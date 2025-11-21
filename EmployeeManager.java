@@ -7,13 +7,13 @@ public class EmployeeManager {
     public static void main(String[] args) {
 
         // ================================
-        // Check if argument count is valid
+        // Task #2 fix: Check argument count
         // ================================
         if (args.length != 1) {
             System.out.println("Error: Wrong number of arguments!");
             System.out.println("Usage: java EmployeeManager <option>");
             System.out.println("Options: l = load | s = show | c = count");
-            return;
+            return; // Early termination if wrong number of arguments
         }
 
         try {
